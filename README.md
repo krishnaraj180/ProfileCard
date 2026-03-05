@@ -1,16 +1,75 @@
-# React + Vite
+# Personal Digital Assistance
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple **React-based web application** that displays different digital voice assistants like **Alexa, Cortana, and Siri** using clean UI components. The project demonstrates **React component structure and styling with Bulma CSS**.
 
-Currently, two official plugins are available:
+## 🚀 Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- Built with **React.js**
+- Styled using **Bulma CSS framework**
+- Reusable **ProfileCard components**
+- Displays information about popular digital assistants
+- Clean and responsive UI design
 
-## React Compiler
+## 🛠️ Technologies Used
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React.js
+- JavaScript (ES6)
+- Bulma CSS
+- HTML5
+- CSS3
 
-## Expanding the ESLint configuration
+## 📂 Project Structure
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+src
+│
+├── components
+│ └── ProfileCard.jsx
+│
+├── images
+│ ├── alexa.png
+│ ├── cortana.png
+│ └── siri.png
+│
+├── App.jsx
+├── index.js
+└── App.css
+
+## 📸 Preview
+
+This application shows digital assistant cards such as:
+
+- **Alexa** – Amazon voice assistant
+- **Cortana** – Microsoft voice assistant
+- **Siri** – Apple voice assistant
+
+Each card displays an image, name, and description.
+
+## 🎯 Learning Objective
+
+This project helps beginners understand:
+
+- React component creation
+- Props usage
+- Component reusability
+- UI styling using Bulma CSS
+
+## 📌 Future Improvements
+
+- Add more digital assistants
+- Improve responsive design
+- Add animations and interactive UI
+
+## 📄 License
+
+This project is open-source and available under the **MIT License**.
+
+## 👨‍💻 Author
+
+**Krishnaraj R**  
+Full Stack Web Developer | AI Enthusiastist
+
+Passionate about building modern web applications using **React.js** and creating responsive user interfaces.  
+Skilled in developing reusable components, integrating APIs, and building scalable frontend applications.
+
+🔗 GitHub: https://github.com/krishnaraj180  
+🔗 LinkedIn: https://www.linkedin.com/in/krishnaraj-r-996871305/
